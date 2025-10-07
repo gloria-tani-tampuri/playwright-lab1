@@ -7,7 +7,6 @@ import { TestData } from '../types';
 import usersData from '../test-data/users.json';
 import checkoutData from '../test-data/checkout.json';
 
-// Define fixture types
 interface TestFixtures {
   loginPage: LoginPage;
   productPage: ProductPage;
@@ -16,7 +15,6 @@ interface TestFixtures {
   testData: TestData;
 }
 
-// Extend base test with our fixtures
 export const test = base.extend<TestFixtures>({
   loginPage: async ({ page }, use) => {
     const loginPage = new LoginPage(page);
