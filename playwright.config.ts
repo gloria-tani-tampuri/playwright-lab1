@@ -29,8 +29,11 @@ export default defineConfig({
     // baseURL: 'http://localhost:3000',
 
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
+  baseURL: 'https://www.saucedemo.com', // Make sure this is set
     trace: 'on-first-retry',
-  },
+    screenshot: 'only-on-failure', 
+  actionTimeout: 10000,
+    navigationTimeout: 15000, },
 
   /* Configure projects for major browsers */
   projects: [
